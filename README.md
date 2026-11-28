@@ -6,14 +6,28 @@ Ward-Beck Systems sub-assembly SA14-161. A circuit-board assembly used inside mo
 
 [M5201](https://wardbecksystems.github.io/WBSps.ca/PAGES/M5201.html)
 
-## Drawings (in the module and console repos)
+## Variants
 
-- [1986 - M5201 - 14-161-02-001 - MACHINE' CONTROL ASSEMBLY SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/COMPUTERS/M5201/1986%20-%20M5201%20-%2014-161-02-001%20-%20MACHINE%27%20CONTROL%20ASSEMBLY%20SCHEMATIC.jpg)
-- [1986 - M5201 - 14-161-02-001 - UJO UJI FOO ROO.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/COMPUTERS/M5201/1986%20-%20M5201%20-%2014-161-02-001%20-%20UJO%20UJI%20FOO%20ROO.jpg)
-- [1986 - M5201 - 14-161-02-001 - UJSE RJID FUT USF.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/COMPUTERS/M5201/1986%20-%20M5201%20-%2014-161-02-001%20-%20UJSE%20RJID%20FUT%20USF.jpg)
-- [1986 - M5201 - 14-161-02-001.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/COMPUTERS/M5201/1986%20-%20M5201%20-%2014-161-02-001.jpg)
-- [1986 - M5201 - 14-161-06-001 - MACHINE CONTROL ASSEMBLY COMPONENT LAYOUT.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/COMPUTERS/M5201/1986%20-%20M5201%20-%2014-161-06-001%20-%20MACHINE%20CONTROL%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg)
-- [19xx - 14-161-02-001 - SA14-161 MACHINE CONTROL ASSEMBLY SCHEMATIC - ISS 1 (2).jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-161-02-001%20-%20SA14-161%20MACHINE%20CONTROL%20ASSEMBLY%20SCHEMATIC%20-%20ISS%201%20%282%29.jpg)
+Drawing numbers read `14-161-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
+
+| Variant | Drawing numbers | Used in |
+|---|---|---|
+| SA14-161 | 14-161-02-001 (schematic) · 14-161-06-001 (component layout) | M5201 |
+
+### SA14-161
+
+- [1986 - M5201 - 14-161-02-001 - MACHINE' CONTROL ASSEMBLY SCHEMATIC.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%2014-161-02-001%20-%20MACHINE%27%20CONTROL%20ASSEMBLY%20SCHEMATIC.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
+- [1986 - M5201 - 14-161-02-001 - UJO UJI FOO ROO.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%2014-161-02-001%20-%20UJO%20UJI%20FOO%20ROO.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
+- [1986 - M5201 - 14-161-02-001 - UJSE RJID FUT USF.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%2014-161-02-001%20-%20UJSE%20RJID%20FUT%20USF.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
+- [1986 - M5201 - 14-161-02-001.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%2014-161-02-001.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
+- 14-161-02-001:1.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- 14-161-02-001:2.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- 14-161-02-001:3.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- 14-161-02-001:4.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- 14-161-02-0011.jpg · `RECOVERY.WBSPS-RAW-Photos`
+- 14-161-02-0013.jpg · `RECOVERY.WBSPS-RAW-Photos`
+- 14-161-02-0014.jpg · `RECOVERY.WBSPS-RAW-Photos`
+- [1986 - M5201 - 14-161-06-001 - MACHINE CONTROL ASSEMBLY COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5201-Machine-Control-Module/blob/HEAD/SCHEMATICS/1986%20-%20M5201%20-%2014-161-06-001%20-%20MACHINE%20CONTROL%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg) · `MODULES.COMPUTERS.M5201-Machine-Control-Module`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
